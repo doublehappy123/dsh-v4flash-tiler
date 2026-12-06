@@ -3,11 +3,11 @@
     "docs/user/develop/basic/publish.zh.md": "3de3a977e0cca074b17744f7372644bc57ee63bd",
     "docs/subsystems/scope.zh.md": "73dbbb751c2ad113cd65d40c99c1942d0c83dc06",
     "docs/subsystems/attachment.zh.md": "22ff91a32b80441e3ea6ad6d4c034295a7d2a81e",
-    "docs/subsystems/tools.zh.md": "74cf97c2658192f508d5be3ad8a2822ee8fdfe29",
+    "docs/subsystems/tools.zh.md": "53f3138e4c565e557cc8253dd22ee720bd8b1275",
     "docs/subsystems/shell.zh.md": "c7f66d13a646ae54926bc3784f7544db643d6653",
-    "docs/subsystems/core.zh.md": "04a735f556d8987b4fdbbf088bf990f1098705fc",
+    "docs/subsystems/core.zh.md": "4b177db8a437a0d276ecfd9394e9d1925368da3e",
     "docs/subsystems/web-client.zh.md": "9d746af29f1cbc67872b1e4b8e0a9a5fb759d9cb",
-    "docs/cookbook/extension-cookbook.zh.md": "101f26de4e34fc6351d6c2609e2dae56c2581498",
+    "docs/cookbook/extension-cookbook.zh.md": "ea9111c995a1c9856b66642c0f1c2a617c7375b5",
     "apps/cli/src/plugin.ts": "e0e37bfd3d49f5871295113829f8c4fa54bfe70b"
   }
 }
