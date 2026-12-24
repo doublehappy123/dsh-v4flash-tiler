@@ -5,8 +5,8 @@
     "docs/subsystems/attachment.zh.md": "c98fcba5fbbe4218ab2d28e8e9a6f2085c249500",
     "docs/subsystems/tools.zh.md": "968358ea0498182c879fc1dbcda44a7940ef318d",
     "docs/subsystems/shell.zh.md": "c98fcba5fbbe4218ab2d28e8e9a6f2085c249500",
-    "docs/subsystems/core.zh.md": "826a506479e778d48f49eeb99c798820e1596e36",
-    "docs/subsystems/web-client.zh.md": "a0a5d0b15a5314e0f377c3d0adae1e4d7904734e",
+    "docs/subsystems/core.zh.md": "832239338353e2f7edf7cd7c346793e77ef14c8c",
+    "docs/subsystems/web-client.zh.md": "7093839bffa60108f07205428adace6f04a4c50d",
     "docs/cookbook/extension-cookbook.zh.md": "9b4843a636f748dfaf4bad22454727a79fcab177",
     "apps/cli/src/plugin.ts": "20553a6a52d1471e0823a6edef159ec31b76a214"
   }
